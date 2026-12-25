@@ -1,0 +1,14 @@
+{
+  "android": 13,
+  "assets": {
+    "Material-Music-Widget-1.1.18-kit.zip": "f046d10b9663ea0f1991fe1e030309c9cff6137b342ebdbf275af5f8a5405edd",
+    "SHA256SUMS": "69af95481f8c9d5abd9c8c5553f017f25429deb00aac30bacf9e1d4f7aab028c",
+    "assemble.py": "6e7278939744e50ccfbd3313f876878d3c2e7a43c12499b1c8dcabcfc71c3d57"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "com.mrosung.materialmusic",
+  "project": "Material-Music-Widget",
+  "version": "1.1.18"
+}

@@ -1,0 +1,20 @@
+{
+  "local": [
+    {
+      "level": 6,
+      "method": 8,
+      "name": "res/font/google_sans_text_bold.ttf",
+      "payload": "7e3377cea7da96af3b59d615e475ac1cf8a6daa4a56a1606d3a762768bf54c81",
+      "sha256": "c1d31895b6ac7b92c583788221d6cfb96c812fd685239cd4a479c09bc69a262a"
+    },
+    {
+      "level": 6,
+      "method": 8,
+      "name": "res/font/google_sans_text_regular.ttf",
+      "payload": "a257ee3e1575409c9feb6de73866a10da1b2db86f3e538b734228f5631c463f5",
+      "sha256": "4880acc91c39ce4334c04cf1be18d9e4309edf9c0c0397a42a5c1a2016e6b4ee"
+    }
+  ],
+  "name": "MaterialMusic-1.1.18.apk",
+  "sha256": "03bafd65cd3071c5866f090e521a0184aea6b0cf6d5fe821c263e4fae539faad"
+}
